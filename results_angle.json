@@ -1,0 +1,52 @@
+{
+  "corpus": "synthetic panorama, 4 texture segments, 2 passes, 72 angles",
+  "frame": "16x12",
+  "cells": 16,
+  "rows": [
+    {
+      "noise": 0,
+      "pass1_rate": 0.7578,
+      "pass2_rate": 1.0,
+      "modes": 252,
+      "multi_angle_units": 74,
+      "max_angles": 44,
+      "c_groups": 66
+    },
+    {
+      "noise": 1,
+      "pass1_rate": 0.4635,
+      "pass2_rate": 0.6311,
+      "modes": 1024,
+      "multi_angle_units": 215,
+      "max_angles": 38,
+      "c_groups": 228
+    },
+    {
+      "noise": 2,
+      "pass1_rate": 0.2309,
+      "pass2_rate": 0.3498,
+      "modes": 1629,
+      "multi_angle_units": 155,
+      "max_angles": 21,
+      "c_groups": 165
+    },
+    {
+      "noise": 3,
+      "pass1_rate": 0.1562,
+      "pass2_rate": 0.2135,
+      "modes": 1875,
+      "multi_angle_units": 94,
+      "max_angles": 16,
+      "c_groups": 98
+    },
+    {
+      "noise": 4,
+      "pass1_rate": 0.1146,
+      "pass2_rate": 0.1519,
+      "modes": 1994,
+      "multi_angle_units": 60,
+      "max_angles": 12,
+      "c_groups": 64
+    }
+  ]
+}
